@@ -8,6 +8,15 @@ namespace Autokorjaamon_Hallintajärjestelmä
     {
     }
 
+    public class Huoltaja
+    {
+        public string Etunimi { get; set; }
+        public string Sukunimi { get; set; }
+        public string Puhelin { get; set; }
+        public string Sähköposti { get; set; }
+
+
+    }
     public class Ajoneuvo
     {
         public string Merkki { get; set; }
