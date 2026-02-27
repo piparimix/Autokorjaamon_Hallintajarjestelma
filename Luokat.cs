@@ -8,17 +8,18 @@ namespace Autokorjaamon_Hallintajärjestelmä
     {
     }
 
-    public class Huoltaja
+    public class Työntekijä
     {
+        public int Työntekijä_Id { get; set; }
         public string Etunimi { get; set; }
         public string Sukunimi { get; set; }
         public string Puhelin { get; set; }
         public string Sähköposti { get; set; }
-
-
     }
     public class Ajoneuvo
     {
+        public Asiakas Asiakas { get; set; }
+        public int Ajoneuvo_Id { get; set; }
         public string Merkki { get; set; }
         public string Malli { get; set; }
         public string Vari { get; set; }
@@ -28,29 +29,38 @@ namespace Autokorjaamon_Hallintajärjestelmä
 
     public class Asiakas
     {
+        public int Asiakas_Id { get; set; }
         public string Etunimi { get; set; }
         public string Sukunimi { get; set; }
         public string Puhelin { get; set; }
         public string Sähköposti { get; set; }
+        public List<Ajoneuvo> Ajoneuvot { get; set; }
     }
 
-    public class Huolto
+    public class Työmääräysrivi
     {
+        public int Työmääräysrivi_Id { get; set; }
+        public int Määrä { get; set; }
+        public string Työtehtävä { get; set; }
+        public decimal Hinta { get; set; }
+        public Varaosa_palvelu VaraosaPalvelu { get; set; }
+    }
+
+    public class Työmääräys
+    {
+        public int Työmääräys_Id { get; set; }
+        public string Lisätiedot { get; set; }
         public Ajoneuvo Ajoneuvo { get; set; }
         public Asiakas Asiakas { get; set; }
-        public DateTime Huoltopvm { get; set; }
-        public string Huoltokohde { get; set; }
-        private decimal _hinta { get; set; }
-        public decimal Hinta
-        {
-            get { return _hinta; }
-            set { _hinta = value; }
-        }
+        public DateTime Työmääräyspvm { get; set; }
+        public List<Työmääräysrivi> Työmääräysrivit { get; set; }
+        public bool OnkoValmis { get; set; }
+    }
 
-        private decimal _alv { get; set; }
-        public decimal Alv
-        {
-            get { return Hinta * 0.24m; }
-        }
+    public class Varaosa_palvelu
+    {
+        public int Varaosa_Id { get; set; }
+        public string VaraosanNimi { get; set; }
+        public decimal Hinta { get; set; }
     }
 }
