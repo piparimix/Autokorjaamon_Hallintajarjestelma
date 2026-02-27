@@ -1,9 +1,26 @@
-﻿<Application x:Class="Autokorjaamon_Hallintajärjestelmä.App"
-             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:Autokorjaamon_Hallintajärjestelmä"
-             StartupUri="MainWindow.xaml">
+﻿<Application
+    x:Class="Autokorjaamon_Hallintajärjestelmä.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:Autokorjaamon_Hallintajärjestelmä"
+    StartupUri="Päävalikko.xaml">
     <Application.Resources>
-         
+        <Style x:Key="ModernButton" TargetType="Button">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border
+                            Margin="5"
+                            Padding="10"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="Black"
+                            BorderThickness="2"
+                            CornerRadius="20">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
     </Application.Resources>
 </Application>

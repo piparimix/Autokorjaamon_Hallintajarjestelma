@@ -1,0 +1,28 @@
+﻿<Window
+    x:Class="Autokorjaamon_Hallintajärjestelmä.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Autokorjaamon_Hallintajärjestelmä"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="Päävalikko - Auto &amp; Huolto Oy"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            Margin="0,20,0,20"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Content="Tervetuloa Auto &amp; Huolto Oy:n hallintajärjestelmään!"
+            FontSize="20" />
+        <UniformGrid HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="Asiakas- ja ajoneuvohallinta" />
+            <Button Content="Varaston ja palveluiden hallinta" />
+            <Button Content="Työmääräyksien hallinta" />
+            <Button Content="Testi" />
+            <Button Content="Testi" />
+            <Button Content="Testi" />
+        </UniformGrid>
+    </Grid>
+</Window>
